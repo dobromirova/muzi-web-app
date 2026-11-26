@@ -1,13 +1,41 @@
-CODE FUNCTIONALITY:
+## MuziApp – Music Community Platform
+MuziApp is a web application designed for music enthusiasts, allowing users to share and discover information about their favourite artists, singles, and albums.
 
-This is my first website coded with Java on IntelliJ. 
-It implements Spring, a MySQL database accessed through Spring Data, as well as a Thymeleaf template engine. 
-It contains 11 web pages, 5 independent entity models, controllers, services and repositories, and 1 REST controller. 
-It is equipped with Spring Security and supports i18n for English and Spanish.
+Users can manually add music entries, explore content shared by other members, manage their personal profiles, and maintain a list of their favourite songs.
 
-For the Front-End I used a bootstrap off of https://colorlib.com
+# Features
+**Music Sharing:** Users can manually add information about singles and albums from their favourite artists.
 
-WEB FUNCTIONALITY:
+**Music Discovery:** Browse music entries published by other users.
 
-MuziApp is a website fit for music lovers, where users can share information about singles and albums by their most loved artists! 
-They can also see what others have added, access their own profile and see the amount of songs they've posted, and have a personal list of all of their favourite songs.
+**User Profiles:** Access personal profiles and view individual contributions to the platform.
+
+**Contribution Tracking:** Keep track of the number of songs shared by each user.
+
+**Favourites:** Add and remove songs from a personal favourites list.
+
+# Technical Implementation
+The application was developed using Java and Spring Boot, following a layered MVC architecture.
+
+The backend consists of:
+
+- 5 entity models.
+- Controllers, services, and repositories.
+- Spring Data for database access.
+- MySQL database integration.
+- Spring Security for authentication and access management.
+- A Song REST Controller providing endpoints to retrieve songs by their ID.
+- Thymeleaf for server-side rendering.
+- Internationalization (i18n) supporting English and Spanish.
+
+The frontend consists of 11 web pages built using Thymeleaf templates and Bootstrap, with a customized design based on a Colorlib template.
+
+# Technologies Used
+- Java
+- Spring Boot
+- Spring Data
+- Spring Security
+- MySQL
+- Thymeleaf
+- Bootstrap
+- HTML / CSS
